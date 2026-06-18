@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayuj Purohit | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#00ff88;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00ff88;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(
+        135deg,
+        #00ff88,
+        #00aaff,
+        #7b2cff,
+        #ff2e63
+    );
+    background-size:400% 400%;
+    animation:gradient 12s ease infinite;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:1.2rem;
+    line-height:1.7;
+}
+
+.btn{
+    margin-top:25px;
+    padding:14px 28px;
+    background:white;
+    color:#111;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    color:#00e5ff;
+}
+
+.about{
+    background:#111827;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.9;
+    text-align:center;
+    font-size:1.1rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,255,255,0.25);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#00ff88;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card li{
+    margin:10px 0;
+}
+
+.contact{
+    text-align:center;
+    background:#111827;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:1.1rem;
+}
+
+.contact a{
+    color:#00e5ff;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:black;
+    color:#aaa;
+}
+
+.highlight{
+    background:linear-gradient(
+        90deg,
+        #00ff88,
+        #00aaff,
+        #7b2cff,
+        #ff2e63
+    );
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.8rem;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo"><span>Ayuj</span> Purohit</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <h1>Ayuj <span class="highlight">Purohit</span></h1>
+
+    <p>
+        Trying to find my worth while giving value to people and the
+        environment around me.
+    </p>
+
+    <a href="#about" class="btn">Explore My Portfolio</a>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+        I am a BBA graduate from Ambedkar University Delhi. Throughout my
+        graduation, I actively volunteered and completed internships at
+        three organizations, where I gained exposure to event management,
+        corporate culture, stakeholder engagement, and professional
+        frameworks.
+        <br><br>
+        My objective is to further develop my leadership abilities,
+        strengthen my understanding of business dynamics and market trends,
+        and achieve holistic growth as a responsible and value-driven
+        professional.
+    </p>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>Canva</li>
+                <li>Microsoft PowerPoint</li>
+                <li>Basic Power BI</li>
+                <li>Microsoft Excel</li>
+                <li>Video Editing</li>
+                <li>Audio Editing</li>
+                <li>Event Management</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Patience</li>
+                <li>Adaptability</li>
+                <li>Communication</li>
+                <li>Problem Solving</li>
+                <li>Teamwork</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="hobbies">
+
+    <h2 class="section-title">Hobbies & Interests</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <ul>
+                <li>🎵 Listening to Music</li>
+                <li>📚 Reading Fiction</li>
+                <li>💬 Group Discussions</li>
+                <li>🎬 Watching Movies & Anime</li>
+                <li>🎮 Playing Video Games</li>
+                <li>🏸 Badminton</li>
+                <li>🏀 Basketball</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Information</h2>
+
+    <p>📧 Email: <a href="mailto:Purohitayuj@gmail.com">Purohitayuj@gmail.com</a></p>
+
+    <p>💻 GitHub:
+        <a href="https://github.com/Dragons-Nimbus" target="_blank">
+            github.com/Dragons-Nimbus
+        </a>
+    </p>
+
+    <p>💼 LinkedIn:
+        <a href="https://www.linkedin.com/in/ayujpurohit" target="_blank">
+            linkedin.com/in/ayujpurohit
+        </a>
+    </p>
+
+    <p>📱 Phone: 9910438581</p>
+
+</section>
+
+<footer>
+    © 2026 Ayuj Purohit | All Rights Reserved
+</footer>
+
+</body>
+</html>
